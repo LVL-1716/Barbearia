@@ -1,0 +1,77 @@
+/* Cor principal de fundo */
+body {
+    background-color: #F1E0C6;
+    color: #3E2C18; /* Marrom escuro para contraste suave */
+}
+
+/* Navbar personalizada */
+header, .navbar, footer {
+    background-color: #3E2C18 !important; /* Marrom escuro */
+}
+
+.navbar-brand span, .navbar-nav .nav-link, footer, footer small {
+    color: #F1E0C6 !important;
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .nav-link:hover {
+    color: #B68B4C !important; /* Dourado suave */
+}
+
+/* Botões */
+.btn-primary {
+    background-color: #B68B4C;
+    border-color: #B68B4C;
+    color: #fff;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: #3E2C18;
+    border-color: #3E2C18;
+    color: #F1E0C6;
+}
+
+/* Cards */
+.card {
+    background-color: #FFF8ED;
+    border: none;
+}
+
+.card-title {
+    color: #B68B4C;
+}
+
+.card-text {
+    color: #3E2C18;
+}
+
+/* Títulos das seções */
+h1, h2, h5 {
+    color: #B68B4C;
+}
+
+/* Carousel */
+.carousel .blockquote {
+    color: #3E2C18;
+}
+
+.carousel .blockquote-footer {
+    color: #B68B4C;
+}
+
+/* Formulário */
+.form-label {
+    color: #3E2C18;
+}
+
+.form-control:focus {
+    border-color: #B68B4C;
+    box-shadow: 0 0 0 0.2rem rgba(182, 139, 76, 0.25);
+}
+
+/* Ajuste para links */
+a {
+    color: #B68B4C;
+}
+a:hover {
+    color: #3E2C18;
+}
